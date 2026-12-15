@@ -1,0 +1,15 @@
+Asoslar|Python dasturlash tilini kim yaratgan?|Guido van Rossum|Dennis Ritchie|James Gosling|Bjarne Stroustrup|A
+Asoslar|3.14 soni qaysi toifaga kiradi?|int|str|float|bool|C
+Asoslar|7 // 2 ifodaning natijasi nechaga teng?|3.5|3|1|4|B
+Shartlar|Tenglikni tekshirish uchun qaysi operator ishlatiladi?|=|!=|==|>=|C
+Shartlar|if dan keyin qo'shimcha shart yozish uchun nima ishlatiladi?|elif|elseif|switch|then|A
+Shartlar|match/case da qolgan barcha holatlar qanday yoziladi?|case else|default|case all|case _|D
+Sikllar|range(5) nechta son beradi?|4|5|6|10|B
+Sikllar|Siklni butunlay to'xtatadigan kalit so'z qaysi?|continue|pass|stop|break|D
+Sikllar|Siklning keyingi qadamiga o'tkazadigan kalit so'z qaysi?|continue|break|return|pass|A
+Tuzilmalar|Qaysi tuzilmani yaratgandan keyin o'zgartirib bo'lmaydi?|list|tuple|set|dict|B
+Tuzilmalar|Qaysi tuzilma takroriy elementlarni saqlamaydi?|list|tuple|set|string|C
+Tuzilmalar|Lug'atdan (dict) qiymat nima orqali olinadi?|Tartib raqami|Kalit|Uzunlik|Toifa|B
+Funksiyalar|Funksiya qaysi kalit so'z bilan yaratiladi?|func|function|def|fun|C
+Funksiyalar|Funksiyadan qiymat qaytaradigan kalit so'z qaysi?|return|print|input|break|A
+Funksiyalar|DRY prinsipi nimani anglatadi?|Kodni tez yozish|Kodni takrorlamaslik|Kodni o'chirish|Kodni yashirish|B
